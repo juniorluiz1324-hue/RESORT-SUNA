@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resort's SUNA - Hospedagens</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="menu">
+        <h2>Resort's SUNA</h2>
+        <a href="index.html">Sair</a>
+    </header>
+
+    <section class="banner">
+        <img src="central.jpg" alt="Resort de luxo">
+
+        <div class="banner-texto">
+            <h1>Encontre sua próxima viagem</h1>
+            <p>Conforto, luxo e experiências inesquecíveis.</p>
+            <a href="#hospedagens" class="btn-banner">
+                Explore agora
+            </a>
+        </div>
+    </section>
+    <main class="container">
+        <h1>Escolha sua hospedagem</h1>
+         <p class="subtitulo">
+            Escolha o lugar perfeito para sua próxima viagem.
+        </p>
+
+        <section class="hospedagens" id="hospedagens">
+
+            <article class="card">
+                <img src="imagem1.jpg.jpg"
+                     alt="Hotel com piscina">
+
+                <div class="conteudo">
+                    <h2>Resort Tropical</h2>
+                    <p>Praia, piscina e café da manhã.</p>
+                    <p class="preco">R$ 450,00 <small>/ diária</small></p>
+
+                    <button class="btn-reservar"
+                        data-nome="Resort Tropical"
+                        data-preco="350">
+                         <a href="finalizar.html" class="botao">rezervar agora</a>
+                    </button>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="imagem2.jpg.jpg"
+                     alt="Casa em meio à natureza">
+
+                <div class="conteudo">
+                    <h2>Chalé da Serra</h2>
+                    <p>Natureza, tranquilidade e conforto.</p>
+                    <p class="preco">R$ 320,00 <small>/ diária</small></p>
+
+                    <button onclick="window.location.href='finalizar.html?hotel=Chalé da Serra&preco=320'">Reservar Agora</buton>
+
+
+
+                
+                    </button>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="imagem3.jpg.jpg"
+                     alt="Hotel moderno com piscina">
+
+                <div class="conteudo">
+                    <h2>Hotel Central</h2>
+                    <p>Conforto e praticidade na cidade.</p>
+                    <p class="preco">R$ 250,00 <small>/ diária</small></p>
+
+                    <button class="btn-reservar"
+                        data-nome="Hotel Central"
+                        data-preco="180">
+                         <a href="finalizar.html" class="botao">rezervar agora</a>
+                    </button>
+                </div>
+            </article>
+
+             <article class="card">
+                <img src="imagem4.jpg (1).jpg"
+                     alt="Hotel moderno com piscina">
+
+                <div class="conteudo">
+                    <h2>Hotel brisa</h2>
+                    <p>leve,praia,relax.</p>
+                    <p class="preco">R$ 180,00 <small>/ diária</small></p>
+
+                    <button class="btn-reservar"
+                        data-nome="Hotel Central"
+                        data-preco="180">
+                         <a href="finalizar.html" class="botao">rezevar agora</a>
+                    </button>
+                </div>
+            </article>
+
+             <article class="card">
+                <img src="imagem5.jpg.jpg"
+                     alt="Hotel moderno com piscina">
+
+                <div class="conteudo">
+                    <h2>Hotel golden</h2>
+                    <p>leve e refrescante, luxo,vip.</p>
+                    <p class="preco">R$ 180,00 <small>/ diária</small></p>
+
+                    <button class="btn-reservar"
+                        data-nome="Hotel Central"
+                        data-preco="180">
+                         <a href="finalizar.html" class="botao">rezervar agora</a>
+                    </button>
+                </div>
+            </article>
+
+
+            <article class="card">
+                <img src="vermelho.png"
+                     alt="Hotel moderno com piscina">
+
+                <div class="conteudo">
+                    <h2>Hotel desejo </h2>
+                    <p>romantico,casal,especial.</p>
+                    <p class="preco">R$ 210,00 <small>/ diária</small></p>
+
+                    <button class="btn-reservar"
+                        data-nome="Hotel Central"
+                        data-preco="180">
+                         <a href="finalizar.html" class="botao">rezervar agora</a>
+                    </button>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+</body>
+</html>
